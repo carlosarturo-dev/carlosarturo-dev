@@ -1,15 +1,15 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <img src="./assets/banner-light.png" alt="Dithered illustration of a volcano under the moon, framed by a window" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.png">
+  <img src="./banner-light.png" alt="Dithered illustration of a volcano under the moon, framed by a window" width="100%">
 </picture>
 
 # Hi 👋, I'm Carlos Arturo
 
 ### Full Stack Java Developer
 
-<img src="./assets/typing.svg" alt="Java and Spring Boot on the backend. Angular on the frontend. Clear rules, consistent data." width="480">
+<img src="./typing.svg" alt="Java and Spring Boot on the backend. Angular on the frontend. Clear rules, consistent data." width="480">
 
 I build web applications with clean code, consistent data and business rules that hold up.
 
@@ -18,8 +18,8 @@ I build web applications with clean code, consistent data and business rules tha
 <h2 align="center">🚀 About Me</h2>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coffee-dark.png">
-  <img src="./assets/coffee-light.png" alt="Dithered illustration of a cup of coffee" width="42%" align="right">
+  <source media="(prefers-color-scheme: dark)" srcset="./coffee-dark.png">
+  <img src="./coffee-light.png" alt="Dithered illustration of a cup of coffee" width="42%" align="right">
 </picture>
 
 **Carlos Arturo** here — a software engineer from Tlaxcala, Mexico 🇲🇽.
@@ -35,7 +35,7 @@ My goal is simple: write code other people can understand and build software the
 <h2 align="center">💻 Tech Stack</h2>
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Java, Spring, Angular, TypeScript, JavaScript, HTML, CSS, Oracle, PostgreSQL, Docker, Maven, Git, GitHub and IntelliJ IDEA" width="532">
+  <img src="./stack.svg" alt="Java, Spring, Angular, TypeScript, JavaScript, HTML, CSS, Oracle, PostgreSQL, Docker, Maven, Git, GitHub and IntelliJ IDEA" width="532">
 </p>
 
 <h2 align="center">📂 Projects</h2>
