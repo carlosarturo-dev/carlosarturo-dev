@@ -20,8 +20,6 @@ Estas son las _tecnologias_ con las que he trabajado:
 ## Me puedes encontrar en: 💻
 
 [![Static Badge](https://img.shields.io/badge/GitHub-grey?style=for-the-badge&logo=github&label=Arthur0393&color=black)](https://github.com/Arthur0393)
-[![Static Badge](https://img.shields.io/badge/youtube-red?style=for-the-badge&logo=youtube&label=Bytez_404&color=red)](https://youtube.com/@Bytez_404)
-[![Static Badge](https://img.shields.io/badge/twitch-purple?style=for-the-badge&logo=twitch&label=Bytez_404&color=purple)](https://twitch.tv/bytez404)
 [![Static Badge](https://img.shields.io/badge/instagram-purple?style=for-the-badge&logo=instagram&label=Charly%20Habara&color=orange)](https://instagram.com/charly_habara)
 
 ## Proyectos destacados 🏆
